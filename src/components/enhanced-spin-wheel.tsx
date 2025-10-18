@@ -567,7 +567,7 @@ export default function EnhancedSpinWheel() {
       <div className="w-full text-white relative mt-4">
         <div className="relative w-full" style={{ aspectRatio: "1920/450" }}>
           <Image
-            src="/diwali.svg"
+            src="/banner-image.png"
             alt="Deepavali Spin the Wheel Banner"
             fill
             style={{ objectFit: "cover" }}
@@ -762,7 +762,7 @@ export default function EnhancedSpinWheel() {
                 {getOfferDetails(currentOffer).discountPercentage}% off!
               </p>
               <p className="text-base sm:text-lg text-white mb-4">
-                Premium investment advice worth ₹ 5 Lakh at an incredible price
+                Premium investment advice worth ₹3 Lakh at an incredible price.
               </p>
               <div className="flex items-center justify-center md:justify-start space-x-4 mb-4">
                 <span className="text-lg sm:text-xl text-gray-400 line-through font-bold">
@@ -780,7 +780,7 @@ export default function EnhancedSpinWheel() {
               </div>
               <p className="text-sm sm:text-base text-white mb-6">
                 Incredible! Now your investments will not just glow, they'll
-                grow!!
+                grow!
               </p>
               <form onSubmit={handleSubmitDetails} className="space-y-4">
                 <Input
